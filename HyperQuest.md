@@ -1,5 +1,5 @@
 # HyperQuest?
-HyperQuest mimics the hyper parameter tuning app from Stanford University, CS231n. HyperQuest is a web-app designed for beginners in Machine Learning to easily get a proper intuition for choosing the right hyper parameters. This is initially an extremely daunting task because not having proper hyper parameters leads to the models breaking down.
+HyperQuest mimics the hyperparameter tuning app from Stanford University, CS231n. HyperQuest is a web-app designed for beginners in Machine Learning to easily get a proper intuition for choosing the right hyperparameters. This is initially an extremely daunting task because not having proper hyperparameters leads to the models breaking down.
 
 ## 1. Two Layer Net
 Try the simple version [here](https://bingcheng.openmc.cn/HyperQuest/versions/TwoLayerNet/).
