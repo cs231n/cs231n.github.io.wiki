@@ -1,0 +1,20 @@
+# HyperQuest?
+HyperQuest mimics the hyper parameter tuning app from Stanford University, CS231n. HyperQuest is a web-app designed for beginners in Machine Learning to easily get a proper intuition for choosing the right hyper parameters. This is initially an extremely daunting task because not having proper hyper parameters leads to the models breaking down.
+
+## 1. Two Layer Net
+Try the simple version [here](https://bingcheng.openmc.cn/HyperQuest/versions/TwoLayerNet/).
+
+## 2. Conv Neural Net 
+Try the convolutional version [here](https://bingcheng.openmc.cn/HyperQuest/versions/ConvNet/).
+
+### Tuning Parameters is time-consuming?
+![https://bingcheng.openmc.cn/HyperQuest/](https://img.vim-cn.com/71/067577b8e3103b3d990144be72a6b5772f85ea.png)
+
+### Don't understand the usage of each parameter?
+![https://bingcheng.openmc.cn/HyperQuest/](https://img.vim-cn.com/6a/2716de2b962e985cf4bfb5d64d9292d8165237.png)
+
+### The meaning of the curve is difficult to understand?
+![https://bingcheng.openmc.cn/HyperQuest/](https://img.vim-cn.com/f8/547ddd6e90b010b448d4473e8d081bc40dd777.png)
+
+### HyperQuest can turn you into an expert!
+![https://bingcheng.openmc.cn/HyperQuest/](https://img.vim-cn.com/58/16771e2f97c0468052b4120ca2c68062b42b74.png)
