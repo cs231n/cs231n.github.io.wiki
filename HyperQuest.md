@@ -18,3 +18,33 @@ Try the convolutional version [here](https://bingcheng.openmc.cn/HyperQuest/vers
 
 ### HyperQuest can turn you into an expert!
 ![https://bingcheng.openmc.cn/HyperQuest/](https://img.vim-cn.com/58/16771e2f97c0468052b4120ca2c68062b42b74.png)
+
+---
+## Embed HyperQuest to your site
+
+1. Use the anchor HTML:
+
+   ```html
+   <div id = 'form'></div>
+   <a type="button" href="javascript: submitForm()">Run</a>
+   <span id="acc"></span>
+   <p id="gradient_canvas"></p>
+   <div id="loss_chart" style="height: 300px; width: 100%;"></div>
+   <div id="train_and_vali_acc" style="height: 300px; width: 100%;"></div>
+   ```
+
+2. Use the HyperQuest Javascript (below the anchor HTML)
+
+   1. Embed the 2-layer net
+   
+   ```javascript
+   <script type="text/javascript" src='https://cdn.plot.ly/plotly-latest.min.js'></script>
+   <script type="text/javascript" src='https://bingcheng.openmc.cn/HyperQuest/html/2-layer-latest.js'></script>
+   ```
+   
+   2. Embed the neural net
+   
+   ```html
+   <script type="text/javascript" src='https://cdn.plot.ly/plotly-latest.min.js'></script>
+   <script type="text/javascript" src='https://bingcheng.openmc.cn/HyperQuest/convhtml/conv-latest.js'></script>
+   ```
